@@ -1,0 +1,18 @@
+1. Перейшов у кореневий каталог `/` і показав вміст
+cd /
+lsРезультат:
+Applications    cores           etc             Library         private         System          Users           var
+bin             dev             home            opt             sbin            tmp             usr             Volumes---
+
+2. Перейшов у каталог `/etc` і показав вміст
+cd /etc
+lsРезультат:
+csh.login    csh.logout   cups   find.codes   ftpusers   gettytab   group   hosts   hosts.equiv
+irbrc   kern_loader.conf   krb5_keytab   ntp.conf   openldap   paths   passwd   pf.conf   pf.os
+pf.anchors   pf.sites   shells   ssh   sudo_lecture   sudoers   sudoers.d   syslog.conf
+ttys   uucp   wfs   xtab   zprofile   zshrc   zshrc_Apple_Terminal---
+
+3. Перейшов у каталог `/home` і показав список користувачів
+cd /home
+lsРезультат:
+maksim

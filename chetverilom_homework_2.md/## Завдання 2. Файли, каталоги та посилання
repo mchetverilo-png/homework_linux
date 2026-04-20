@@ -1,0 +1,10 @@
+1. Створив новий каталог у домашньому каталозі
+mkdir ~/my_folder2. Перейшов до каталогу
+cd ~/my_folder3. Створив новий файл
+touch file.txt4. Скопіював файл під новою назвою
+cp file.txt file_copy.txt5. Перейменував копію
+mv file_copy.txt renamed.txt6. Створив жорстке посилання
+ln file.txt hard_link.txt7. Створив символічне (м’яке) посилання
+ln -s file.txt symbolic_link.txt8. Знайшов файл за ім’ям
+find ~ -name file.txtРезультат:
+/Users/maksim/my_folder/file.txt
